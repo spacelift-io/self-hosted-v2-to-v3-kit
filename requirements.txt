@@ -1,2 +1,2 @@
-boto3==1.45.2
+boto3==1.45.8
 packaging==26.4
